@@ -1,0 +1,797 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Альфа-Банк</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- БЛОК 1: HERO (тёмный фон с навигацией и 5 карточками) -->
+  <!-- ============================================ -->
+  <section class="hero">
+    <div class="container">
+
+      <!-- Хедер -->
+      <header class="header">
+        <a href="#" class="logo" aria-label="Альфа-Банк">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="#EF3124"/>
+            <path d="M10.5 22L15.7 10.2C15.85 9.86 16.15 9.86 16.3 10.2L21.5 22M12.8 17.3H19.2" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <a href="#" class="nav__link nav__link--active">Частным лицам</a>
+          <a href="#" class="nav__link">Малому бизнесу и ИП</a>
+          <a href="#" class="nav__link">Среднему и крупному бизнесу</a>
+        </nav>
+
+        <button class="header__search" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="9" cy="9" r="6.2" stroke="white" stroke-width="1.7"/>
+            <path d="M13.7 13.7L17.5 17.5" stroke="white" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+
+        <div class="header__actions">
+          <button class="btn btn--ghost">Стать клиентом</button>
+          <button class="btn btn--primary">Войти</button>
+        </div>
+
+        <button class="header__burger" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </header>
+
+      <!-- Сетка из 5 карточек -->
+      <div class="hero__grid">
+
+        <!-- Большая карточка: Альфа-Вклад 22% -->
+        <article class="hero-card hero-card--vklad">
+          <div class="hero-card__content">
+            <h2 class="hero-card__title">Альфа-Вклад</h2>
+            <p class="hero-card__subtitle">Успейте получить 22% годовых —<br>только до 31 мая</p>
+            <button class="btn btn--primary hero-card__btn">Открыть вклад</button>
+          </div>
+          <div class="hero-card__visual hero-card__visual--vklad" aria-hidden="true">
+            <!-- 3D-стилизованный "22%" с хроматическим градиентом -->
+            <svg class="vklad-22" viewBox="0 0 420 340" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FF4757"/>
+                  <stop offset="20%" stop-color="#FFA502"/>
+                  <stop offset="40%" stop-color="#FFD93D"/>
+                  <stop offset="60%" stop-color="#26DE81"/>
+                  <stop offset="80%" stop-color="#3742FA"/>
+                  <stop offset="100%" stop-color="#A55EEA"/>
+                </linearGradient>
+                <linearGradient id="chromeSide" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#2D1B4E"/>
+                  <stop offset="100%" stop-color="#0F0524"/>
+                </linearGradient>
+              </defs>
+              <!-- 3D side extrusion (back layer) -->
+              <g transform="translate(14,14)" opacity="0.85">
+                <text x="0" y="240" font-family="Manrope, sans-serif" font-weight="800" font-size="280" fill="url(#chromeSide)" letter-spacing="-12">22%</text>
+              </g>
+              <!-- Front layer -->
+              <text x="0" y="240" font-family="Manrope, sans-serif" font-weight="800" font-size="280" fill="url(#chrome)" letter-spacing="-12">22%</text>
+              <!-- Sparkles around -->
+              <circle cx="370" cy="80" r="6" fill="#FFD93D"/>
+              <circle cx="395" cy="120" r="3" fill="#FF4757"/>
+              <circle cx="50" cy="40" r="4" fill="#26DE81"/>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Кредитная карта -->
+        <article class="hero-card hero-card--credit">
+          <h3 class="hero-card__title hero-card__title--sm">Кредитная карта</h3>
+          <div class="hero-card__visual hero-card__visual--credit" aria-hidden="true">
+            <svg viewBox="0 0 220 200" xmlns="http://www.w3.org/2000/svg">
+              <!-- Card -->
+              <g transform="translate(60,40) rotate(-8 50 70)">
+                <rect width="100" height="140" rx="12" fill="#EF3124"/>
+                <text x="12" y="34" font-family="Manrope" font-size="12" font-weight="600" fill="#fff" opacity="0.9">credit</text>
+                <text x="76" y="128" font-family="Manrope" font-size="32" font-weight="800" fill="#fff">A</text>
+              </g>
+              <!-- Emoji stickers -->
+              <circle cx="40" cy="50" r="20" fill="#FFD93D"/>
+              <text x="40" y="58" text-anchor="middle" font-size="22">😍</text>
+              <circle cx="180" cy="160" r="18" fill="#FF6B81"/>
+              <text x="180" y="167" text-anchor="middle" font-size="20">❤️</text>
+              <circle cx="180" cy="50" r="14" fill="#26DE81"/>
+              <text x="180" y="56" text-anchor="middle" font-size="16">✨</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Инвестируйте и зарабатывайте -->
+        <article class="hero-card hero-card--invest">
+          <h3 class="hero-card__title hero-card__title--sm">Инвестируйте<br>и зарабатывайте</h3>
+          <div class="hero-card__visual hero-card__visual--invest" aria-hidden="true">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="sphereGreen" cx="0.35" cy="0.3">
+                  <stop offset="0%" stop-color="#fff"/>
+                  <stop offset="30%" stop-color="#A6F0C0"/>
+                  <stop offset="100%" stop-color="#0E9F5C"/>
+                </radialGradient>
+              </defs>
+              <!-- Yellow halo -->
+              <circle cx="100" cy="110" r="80" fill="#FFE066" opacity="0.6"/>
+              <!-- Sphere -->
+              <circle cx="100" cy="100" r="68" fill="url(#sphereGreen)"/>
+              <!-- Arrow up-right -->
+              <g transform="translate(100,100) rotate(45)">
+                <rect x="-8" y="-40" width="16" height="80" rx="4" fill="#fff"/>
+                <polygon points="-22,-30 22,-30 0,-58" fill="#fff"/>
+              </g>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Кредит наличными -->
+        <article class="hero-card hero-card--cash">
+          <h3 class="hero-card__title hero-card__title--sm">Кредит наличными</h3>
+          <div class="hero-card__visual hero-card__visual--cash" aria-hidden="true">
+            <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+              <!-- Stack of bills -->
+              <g transform="translate(60,40) rotate(-10 60 30)">
+                <rect width="120" height="60" rx="6" fill="#FF4757"/>
+                <rect x="10" y="10" width="100" height="40" rx="4" fill="#fff" opacity="0.15"/>
+              </g>
+              <g transform="translate(70,55) rotate(8 60 30)">
+                <rect width="120" height="60" rx="6" fill="#FF7E8B"/>
+              </g>
+              <!-- Coins -->
+              <circle cx="50" cy="110" r="18" fill="#FFD93D" stroke="#E8B400" stroke-width="2"/>
+              <text x="50" y="116" text-anchor="middle" font-size="16" font-weight="800" fill="#7A5A00">₽</text>
+              <circle cx="200" cy="120" r="14" fill="#FFA502"/>
+              <!-- Sparkles -->
+              <text x="35" y="40" font-size="20">✨</text>
+              <text x="200" y="40" font-size="16">✨</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Бесплатная Альфа-Карта -->
+        <article class="hero-card hero-card--alfacard">
+          <h3 class="hero-card__title hero-card__title--sm">Бесплатная<br>Альфа-Карта</h3>
+          <div class="hero-card__visual hero-card__visual--alfacard" aria-hidden="true">
+            <svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+              <!-- Envelope back -->
+              <rect x="40" y="30" width="160" height="110" rx="10" fill="#F5B770"/>
+              <!-- Card emerging -->
+              <g transform="translate(80,15) rotate(-6 60 80)">
+                <rect width="120" height="160" rx="12" fill="#EF3124"/>
+                <text x="100" y="148" text-anchor="end" font-family="Manrope" font-size="44" font-weight="800" fill="#fff">A</text>
+              </g>
+              <!-- Envelope front flap -->
+              <path d="M40 110 L120 150 L200 110 L200 140 Q200 140 200 140 L40 140 Z" fill="#E89A4A"/>
+            </svg>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- БЛОК 2: «Выбирайте лучшее» -->
+  <!-- ============================================ -->
+  <section class="products">
+    <div class="container">
+      <div class="products__header">
+        <h2 class="section-title">Выбирайте лучшее</h2>
+        <div class="tabs tabs--pills" data-tabs>
+          <button class="tab is-active" data-tab="all">Для всех</button>
+          <button class="tab" data-tab="small">Малому бизнесу</button>
+          <button class="tab" data-tab="large">Крупному бизнесу</button>
+        </div>
+      </div>
+
+      <div class="products__grid" data-panel="all">
+        <!-- Дебетовые карты -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Дебетовые карты</h3>
+            <p class="product-card__sub">Суперкэшбэк до 100%</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <g transform="translate(15,20) rotate(-8 50 50)">
+                <rect width="100" height="110" rx="10" fill="#EF3124"/>
+                <text x="80" y="98" text-anchor="end" font-family="Manrope" font-size="40" font-weight="800" fill="#fff">A</text>
+              </g>
+              <circle cx="115" cy="50" r="14" fill="#A55EEA"/>
+              <text x="115" y="57" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">₽</text>
+              <path d="M5 100 L25 90 L25 95 L40 95 L40 105 L25 105 L25 110 Z" fill="#3742FA"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Кредитные карты -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Кредитные карты</h3>
+            <p class="product-card__sub">Обслуживание 0 ₽</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <g transform="translate(15,20) rotate(-8 50 50)">
+                <rect width="100" height="110" rx="10" fill="#EF3124"/>
+                <text x="12" y="28" font-family="Manrope" font-size="11" font-weight="600" fill="#fff" opacity="0.9">credit</text>
+                <text x="80" y="98" text-anchor="end" font-family="Manrope" font-size="40" font-weight="800" fill="#fff">A</text>
+              </g>
+              <circle cx="20" cy="70" r="16" fill="#A6E3F7"/>
+              <circle cx="120" cy="105" r="12" fill="#FFD93D"/>
+              <text x="120" y="111" text-anchor="middle" font-size="12" font-weight="800" fill="#7A5A00">₽</text>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Кредиты -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Кредиты</h3>
+            <p class="product-card__sub">Оформление онлайн</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="creditGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#26DE81"/>
+                  <stop offset="50%" stop-color="#1DD1A1"/>
+                  <stop offset="100%" stop-color="#FF4757"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(20,30) rotate(-6 50 40)">
+                <rect width="100" height="80" rx="10" fill="url(#creditGrad)"/>
+                <text x="86" y="22" text-anchor="end" font-family="Manrope" font-size="11" font-weight="700" fill="#FF4757" style="paint-order: stroke; stroke: white; stroke-width: 2px;">credit</text>
+                <circle cx="22" cy="50" r="14" fill="#fff"/>
+                <text x="22" y="56" text-anchor="middle" font-size="14" font-weight="800" fill="#26DE81">₽</text>
+              </g>
+              <path d="M10 110 L20 95 L25 105 L35 90" stroke="#26DE81" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <text x="115" y="125" font-size="14">✦</text>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Накопления -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Накопления</h3>
+            <p class="product-card__sub">Доход с первого месяца</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="blobP" cx="0.35" cy="0.3">
+                  <stop offset="0%" stop-color="#E2B3FF"/>
+                  <stop offset="100%" stop-color="#8B5CF6"/>
+                </radialGradient>
+              </defs>
+              <ellipse cx="70" cy="75" rx="55" ry="48" fill="url(#blobP)"/>
+              <text x="70" y="92" text-anchor="middle" font-family="Manrope" font-size="50" font-weight="800" fill="#fff">₽</text>
+              <ellipse cx="85" cy="115" rx="40" ry="8" fill="#FF4757"/>
+              <circle cx="115" cy="45" r="6" fill="#FFD93D"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Инвестиции -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Инвестиции</h3>
+            <p class="product-card__sub">Начните зарабатывать</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <!-- Bars chart -->
+              <rect x="15" y="80" width="18" height="45" rx="3" fill="#A55EEA"/>
+              <rect x="38" y="60" width="18" height="65" rx="3" fill="#3742FA"/>
+              <rect x="61" y="40" width="18" height="85" rx="3" fill="#26DE81"/>
+              <!-- Arrow up-right -->
+              <g transform="translate(95,30) rotate(45)">
+                <rect x="-6" y="-22" width="12" height="50" rx="3" fill="#FF4757"/>
+                <polygon points="-16,-14 16,-14 0,-32" fill="#FF4757"/>
+              </g>
+              <circle cx="120" cy="105" r="6" fill="#FFD93D"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Ипотека -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Ипотека</h3>
+            <p class="product-card__sub">Одобрим за 60 секунд</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <!-- House body -->
+              <rect x="40" y="55" width="60" height="70" fill="#EF3124"/>
+              <polygon points="30,55 70,18 110,55" fill="#C8221A"/>
+              <!-- Window -->
+              <rect x="55" y="70" width="30" height="40" fill="#FFD93D"/>
+              <!-- Side building -->
+              <rect x="100" y="75" width="22" height="50" fill="#3742FA"/>
+              <rect x="105" y="85" width="5" height="5" fill="#A6E3F7"/>
+              <rect x="113" y="85" width="5" height="5" fill="#A6E3F7"/>
+              <!-- Ground -->
+              <ellipse cx="70" cy="128" rx="55" ry="4" fill="#000" opacity="0.1"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Alfa Only -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Alfa Only</h3>
+            <p class="product-card__sub">Ваш премиальный сервис</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#F0F0F5"/>
+                  <stop offset="50%" stop-color="#C8CAD0"/>
+                  <stop offset="100%" stop-color="#9CA0AA"/>
+                </linearGradient>
+              </defs>
+              <g transform="translate(25,18) rotate(-6 45 55)">
+                <rect width="90" height="110" rx="10" fill="url(#silver)"/>
+                <text x="78" y="98" text-anchor="end" font-family="Manrope" font-size="38" font-weight="800" fill="#0A0A0A">A</text>
+              </g>
+              <!-- Orbiting circle -->
+              <ellipse cx="80" cy="80" rx="55" ry="20" stroke="#0A0A0A" stroke-width="1.5" fill="none" transform="rotate(-20 80 80)"/>
+              <circle cx="130" cy="73" r="6" fill="#0A0A0A"/>
+            </svg>
+          </div>
+        </a>
+
+        <!-- Для детей и семьи -->
+        <a class="product-card" href="#">
+          <div class="product-card__text">
+            <h3 class="product-card__title">Для детей и семьи</h3>
+            <p class="product-card__sub">Карты с кэшбэком</p>
+          </div>
+          <div class="product-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg">
+              <!-- Gummy bear -->
+              <g transform="translate(35,30)">
+                <!-- Ears -->
+                <circle cx="12" cy="12" r="11" fill="#EF3124"/>
+                <circle cx="58" cy="12" r="11" fill="#EF3124"/>
+                <!-- Head -->
+                <ellipse cx="35" cy="28" rx="26" ry="22" fill="#EF3124"/>
+                <!-- Body -->
+                <ellipse cx="35" cy="62" rx="32" ry="28" fill="#EF3124"/>
+                <!-- Arms -->
+                <ellipse cx="5" cy="55" rx="10" ry="14" fill="#EF3124"/>
+                <ellipse cx="65" cy="55" rx="10" ry="14" fill="#EF3124"/>
+                <!-- Eyes -->
+                <circle cx="25" cy="25" r="3" fill="#0A0A0A"/>
+                <circle cx="45" cy="25" r="3" fill="#0A0A0A"/>
+                <!-- Highlight -->
+                <ellipse cx="25" cy="60" rx="8" ry="4" fill="#fff" opacity="0.3"/>
+              </g>
+            </svg>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================ -->
+  <!-- БЛОК 3: Кэшбэк-баннер -->
+  <!-- ============================================ -->
+  <section class="cashback">
+    <div class="container">
+      <div class="cashback__banner">
+        <div class="cashback__text">
+          <h2 class="cashback__title">Наши клиенты получают повышенный кэшбэк у партнёров</h2>
+          <p class="cashback__desc">Каждый месяц мы собираем для вас выгодные предложения партнёров: кэшбэк на продукты, одежду, технику, развлечения, образование и не только. Становитесь клиентом и забирайте кэшбэк!</p>
+          <button class="btn btn--primary">Стать клиентом</button>
+        </div>
+        <div class="cashback__visual" aria-hidden="true">
+          <!-- Phone mock -->
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <div class="phone__screen">
+              <!-- Floating tag -->
+              <div class="phone-tag phone-tag--top">
+                <strong>Кэшбэк</strong>
+                <span>и сервисы</span>
+              </div>
+              <!-- Balance card -->
+              <div class="phone-balance">
+                <span class="phone-balance__label">Баланс</span>
+                <strong class="phone-balance__amount">5 678 ₽</strong>
+              </div>
+              <!-- Big red arrow -->
+              <div class="phone-arrow">
+                <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M70 25 L70 55 L50 55 L50 70 L20 40 L50 10 L50 25 Z" fill="#EF3124"/>
+                </svg>
+              </div>
+              <!-- Tab bar at bottom -->
+              <div class="phone-tabs">
+                <div class="phone-tabs__item phone-tabs__item--active"></div>
+                <div class="phone-tabs__item"></div>
+                <div class="phone-tabs__item"></div>
+                <div class="phone-tabs__item"></div>
+                <div class="phone-tabs__item"></div>
+              </div>
+            </div>
+          </div>
+          <!-- Top hints -->
+          <div class="cashback-hint cashback-hint--1">подборки</div>
+          <div class="cashback-hint cashback-hint--2">по кредиткам</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================ -->
+  <!-- БЛОК 4: «Сервисы» -->
+  <!-- ============================================ -->
+  <section class="services">
+    <div class="container">
+      <h2 class="section-title services__title">Сервисы</h2>
+
+      <div class="services__grid">
+        <!-- Левая колонка -->
+        <div class="services__left">
+          <article class="currency-card">
+            <div class="currency-card__head">
+              <h3 class="currency-card__title">Курсы валют</h3>
+              <div class="currency-card__select">
+                Наличные
+                <svg width="12" height="12" viewBox="0 0 12 12"><path d="M2 4 L6 8 L10 4" stroke="#0A0A0A" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+            <table class="currency-table">
+              <thead>
+                <tr>
+                  <th>валюта</th>
+                  <th>продать</th>
+                  <th>купить</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="currency-flag currency-flag--us"></span>
+                    <div class="currency-name">USD <small>Доллар США (USD)</small></div>
+                  </td>
+                  <td>75,1</td>
+                  <td>76,9</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="currency-flag currency-flag--eu"></span>
+                    <div class="currency-name">EUR <small>Евро (EUR)</small></div>
+                  </td>
+                  <td>91</td>
+                  <td>92,5</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="currency-flag currency-flag--cn"></span>
+                    <div class="currency-name">CNY <small>Китайский юань (CNY)</small></div>
+                  </td>
+                  <td>11,3</td>
+                  <td>11,45</td>
+                </tr>
+              </tbody>
+            </table>
+            <a href="#" class="currency-card__more">Больше валют ›</a>
+            <p class="currency-card__note">Информация о курсах обмена иностранных валют является справочной и может меняться в течение дня. Точную информацию о курсе валюты уточняйте в выбранном Альфа-Центре отделений или интернет-банке.</p>
+          </article>
+
+          <article class="service-card service-card--support">
+            <div class="service-card__text">
+              <h3 class="service-card__title">Поддержка</h3>
+              <p class="service-card__sub">Любой вопрос решим по телефону или в чате</p>
+            </div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="12" width="40" height="28" rx="14" fill="#A6E3F7"/>
+                <circle cx="18" cy="26" r="2.5" fill="#0A0A0A"/>
+                <circle cx="28" cy="26" r="2.5" fill="#0A0A0A"/>
+                <circle cx="38" cy="26" r="2.5" fill="#0A0A0A"/>
+                <rect x="28" y="22" width="26" height="18" rx="9" fill="#3742FA"/>
+                <circle cx="38" cy="31" r="2" fill="#fff"/>
+                <circle cx="46" cy="31" r="2" fill="#fff"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+
+        <!-- Правая колонка -->
+        <div class="services__right">
+          <article class="service-card">
+            <div class="service-card__text">
+              <h3 class="service-card__title">Отделения банка и банкоматы</h3>
+              <p class="service-card__sub">Найдите ближайшее к вам отделение или банкомат</p>
+            </div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30 8 C18 8 10 17 10 28 C10 40 30 54 30 54 C30 54 50 40 50 28 C50 17 42 8 30 8 Z" fill="#EF3124"/>
+                <circle cx="30" cy="26" r="9" fill="#fff"/>
+                <text x="30" y="32" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="800" fill="#EF3124">A</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__text">
+              <h3 class="service-card__title">Платежи и переводы</h3>
+              <p class="service-card__sub">Оплачивайте и переводите деньги без комиссии</p>
+            </div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 22 L42 22 L42 14 L54 25 L42 36 L42 28 L8 28 Z" fill="#26DE81"/>
+                <path d="M52 38 L18 38 L18 30 L6 41 L18 52 L18 44 L52 44 Z" fill="#EF3124"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__text">
+              <h3 class="service-card__title">Купить или продать недвижимость</h3>
+              <p class="service-card__sub">Сделка под ключ, быстро и безопасно</p>
+            </div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="10,30 30,12 50,30 50,52 10,52" fill="#EF3124"/>
+                <rect x="24" y="36" width="12" height="16" fill="#fff"/>
+                <rect x="14" y="34" width="6" height="6" fill="#FFD93D"/>
+                <rect x="40" y="34" width="6" height="6" fill="#FFD93D"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="service-card service-card--dark">
+            <div class="service-card__text">
+              <h3 class="service-card__title">Оформить самозанятость</h3>
+              <p class="service-card__sub">Доходы, налоги и выгода в одном приложении</p>
+            </div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="14" width="40" height="36" rx="6" fill="#EF3124"/>
+                <rect x="10" y="14" width="40" height="10" rx="6" fill="#C8221A"/>
+                <rect x="16" y="10" width="3" height="10" rx="1.5" fill="#0A0A0A"/>
+                <rect x="41" y="10" width="3" height="10" rx="1.5" fill="#0A0A0A"/>
+                <text x="30" y="42" text-anchor="middle" font-family="Manrope" font-size="14" font-weight="800" fill="#fff">₽</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================ -->
+  <!-- БЛОК 5: «Пользуйтесь выгодными предложениями» -->
+  <!-- ============================================ -->
+  <section class="offers">
+    <div class="container">
+      <h2 class="section-title offers__title">Пользуйтесь выгодными<br>предложениями в наших сервисах</h2>
+
+      <div class="offers__tabs" data-tabs>
+        <button class="offer-tab is-active" data-tab="mobile">
+          <span class="offer-tab__ico offer-tab__ico--dark">A</span>
+          Альфа-Мобайл
+        </button>
+        <button class="offer-tab" data-tab="travel">
+          <span class="offer-tab__ico offer-tab__ico--travel">✈</span>
+          Альфа-Тревел
+        </button>
+        <button class="offer-tab" data-tab="afisha">
+          <span class="offer-tab__ico offer-tab__ico--afisha">●</span>
+          Афиша
+        </button>
+        <button class="offer-tab" data-tab="fuel">
+          <span class="offer-tab__ico offer-tab__ico--fuel">⛽</span>
+          Заправки
+        </button>
+        <button class="offer-tab" data-tab="split">
+          <span class="offer-tab__ico offer-tab__ico--split">◐</span>
+          Подели
+        </button>
+        <button class="offer-tab" data-tab="insurance">
+          <span class="offer-tab__ico offer-tab__ico--insurance">🛡</span>
+          Страхование
+        </button>
+      </div>
+
+      <div class="offers__grid" data-panel="mobile">
+        <article class="offer-card offer-card--sim">
+          <div class="offer-card__text">
+            <h3 class="offer-card__title">Альфа-выгодная связь</h3>
+            <p class="offer-card__sub">50 ГБ, 500 мин — от 500 ₽</p>
+          </div>
+          <div class="offer-card__visual" aria-hidden="true">
+            <svg viewBox="0 0 280 220" xmlns="http://www.w3.org/2000/svg">
+              <!-- Hand -->
+              <path d="M40 200 Q30 150 50 130 Q80 90 130 100 Q160 105 175 130 L195 160 Q205 180 195 200 Z" fill="#5DC3F2"/>
+              <path d="M105 130 Q110 80 130 75 Q150 75 145 130" fill="#5DC3F2"/>
+              <path d="M125 130 Q130 60 150 60 Q170 60 165 130" fill="#5DC3F2"/>
+              <path d="M145 135 Q155 75 170 80 Q185 88 180 135" fill="#5DC3F2"/>
+              <!-- SIM card -->
+              <g transform="translate(125,55) rotate(15 40 30)">
+                <rect width="80" height="60" rx="8" fill="#EF3124"/>
+                <rect x="10" y="14" width="22" height="32" rx="3" fill="#FFD93D" stroke="#0A0A0A" stroke-width="1"/>
+                <line x1="14" y1="22" x2="28" y2="22" stroke="#0A0A0A" stroke-width="1"/>
+                <line x1="14" y1="30" x2="28" y2="30" stroke="#0A0A0A" stroke-width="1"/>
+                <line x1="14" y1="38" x2="28" y2="38" stroke="#0A0A0A" stroke-width="1"/>
+              </g>
+              <!-- Green tag -->
+              <rect x="200" y="155" width="44" height="38" rx="6" fill="#26DE81" transform="rotate(12 222 174)"/>
+              <text x="222" y="180" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" transform="rotate(12 222 174)">↗</text>
+              <!-- Pink tag -->
+              <circle cx="180" cy="100" r="14" fill="#FF6B81"/>
+            </svg>
+          </div>
+        </article>
+
+        <article class="offer-card offer-card--internet">
+          <div class="offer-card__text">
+            <h3 class="offer-card__title">Безлимитный интернет</h3>
+            <p class="offer-card__sub">Безлимитно и навсегда с тарифом Лайк</p>
+            <a href="#" class="offer-card__link">Оформить сим
+              <svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8 L12 8 M8 4 L12 8 L8 12" stroke="#0A0A0A" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="offer-card__visual" aria-hidden="true">
+            <svg viewBox="0 0 280 220" xmlns="http://www.w3.org/2000/svg">
+              <!-- Gift box -->
+              <rect x="80" y="100" width="120" height="100" rx="6" fill="#EF3124"/>
+              <rect x="80" y="100" width="120" height="20" fill="#C8221A"/>
+              <rect x="130" y="100" width="20" height="100" fill="#FFD93D"/>
+              <!-- Bow -->
+              <ellipse cx="125" cy="95" rx="20" ry="12" fill="#FFD93D"/>
+              <ellipse cx="155" cy="95" rx="20" ry="12" fill="#FFD93D"/>
+              <circle cx="140" cy="95" r="8" fill="#E8B400"/>
+              <!-- Floating bubbles -->
+              <circle cx="200" cy="50" r="22" fill="#A55EEA"/>
+              <text x="200" y="58" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">%</text>
+              <circle cx="60" cy="85" r="18" fill="#26DE81"/>
+              <text x="60" y="92" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">GB</text>
+              <circle cx="230" cy="120" r="14" fill="#FF6B81"/>
+              <text x="230" y="128" text-anchor="middle" font-size="16">♥</text>
+              <circle cx="40" cy="160" r="10" fill="#5DC3F2"/>
+            </svg>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================ -->
+  <!-- БЛОК 6: «О банке» -->
+  <!-- ============================================ -->
+  <section class="about">
+    <div class="container">
+      <div class="about__header">
+        <h2 class="section-title">О банке</h2>
+        <div class="tabs tabs--pills" data-tabs>
+          <button class="tab is-active" data-tab="achievements">Достижения</button>
+          <button class="tab" data-tab="career">Работа в Альфе</button>
+        </div>
+      </div>
+
+      <div class="about__grid">
+        <!-- Большая тёмная карточка -->
+        <article class="about-card about-card--hero">
+          <div class="about-card__text">
+            <h3 class="about-card__title">Альфа-Банк — лучший работодатель России</h3>
+            <p class="about-card__sub">Третий год подряд по версии HeadHunter</p>
+          </div>
+          <div class="about-card__visual about-card__visual--hero" aria-hidden="true">
+            <svg viewBox="0 0 300 280" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="goldCoin" cx="0.35" cy="0.3">
+                  <stop offset="0%" stop-color="#FFF4B3"/>
+                  <stop offset="50%" stop-color="#FFD93D"/>
+                  <stop offset="100%" stop-color="#D49500"/>
+                </radialGradient>
+              </defs>
+              <!-- Pedestal red card -->
+              <g transform="translate(60,60) rotate(-12 70 90)">
+                <rect width="140" height="180" rx="14" fill="#EF3124"/>
+                <text x="110" y="158" text-anchor="end" font-family="Manrope" font-size="64" font-weight="800" fill="#fff">A</text>
+              </g>
+              <!-- hh logo -->
+              <g transform="translate(70,40) rotate(-8 50 50)">
+                <rect width="100" height="100" rx="18" fill="#FFD93D"/>
+                <text x="50" y="74" text-anchor="middle" font-family="Manrope" font-size="56" font-weight="800" fill="#0A0A0A">hh</text>
+              </g>
+              <!-- Star -->
+              <g transform="translate(220,80)">
+                <polygon points="20,0 25,15 40,15 28,24 33,40 20,30 7,40 12,24 0,15 15,15" fill="#FFD93D"/>
+              </g>
+              <!-- Coins -->
+              <circle cx="190" cy="180" r="24" fill="url(#goldCoin)" stroke="#A77800" stroke-width="1.5"/>
+              <text x="190" y="190" text-anchor="middle" font-family="Manrope" font-size="22" font-weight="800" fill="#fff">A</text>
+              <circle cx="240" cy="220" r="20" fill="url(#goldCoin)" stroke="#A77800" stroke-width="1.5"/>
+              <text x="240" y="228" text-anchor="middle" font-family="Manrope" font-size="18" font-weight="800" fill="#fff">A</text>
+              <circle cx="120" cy="240" r="16" fill="url(#goldCoin)" stroke="#A77800" stroke-width="1.5"/>
+              <circle cx="265" cy="155" r="12" fill="url(#goldCoin)" stroke="#A77800" stroke-width="1"/>
+              <circle cx="50" cy="200" r="10" fill="url(#goldCoin)" stroke="#A77800" stroke-width="1"/>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Правая колонка: две карточки -->
+        <div class="about__right">
+          <article class="about-card about-card--stats">
+            <div class="about-card__text">
+              <h3 class="about-card__title about-card__title--md">Крупнейший частный банк</h3>
+              <ul class="about-stats">
+                <li>40 миллионов клиентов выбрали нас</li>
+                <li>800+ офисов и доставка в 2500 городов</li>
+              </ul>
+            </div>
+            <div class="about-card__visual" aria-hidden="true">
+              <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <radialGradient id="goldA" cx="0.3" cy="0.3">
+                    <stop offset="0%" stop-color="#FFF4B3"/>
+                    <stop offset="50%" stop-color="#FFD93D"/>
+                    <stop offset="100%" stop-color="#C58A00"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="60" cy="60" r="50" fill="url(#goldA)" stroke="#A77800" stroke-width="2"/>
+                <text x="60" y="80" text-anchor="middle" font-family="Manrope" font-size="60" font-weight="800" fill="#fff">A</text>
+              </svg>
+            </div>
+          </article>
+
+          <article class="about-card about-card--reviews">
+            <div class="about-card__text">
+              <h3 class="about-card__title about-card__title--md">Отзывы</h3>
+              <p class="about-card__sub">Мы читаем все ваши комментарии о нашей работе. И каждый день стремимся быть лучше</p>
+            </div>
+            <div class="about-card__visual" aria-hidden="true">
+              <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(15,15) rotate(-6 45 55)">
+                  <rect width="90" height="110" rx="12" fill="#EF3124"/>
+                  <polygon points="55,80 60,95 76,95 64,104 69,120 55,110 41,120 46,104 34,95 50,95" fill="#fff"/>
+                  <text x="74" y="100" text-anchor="end" font-family="Manrope" font-size="22" font-weight="800" fill="#fff" opacity="0.4">A</text>
+                </g>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">© Альфа-Банк, 1990–2026. Учебная вёрстка.</p>
+    </div>
+  </footer>
+
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
